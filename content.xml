@@ -1,0 +1,921 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260407122450MMP8XY</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260407122450HY4PAE</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>¿Afecta la tecnología a nuestra salud mental?</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1775557480030</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnoh2vrb-4jwvw31m8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Afecta la tecnología a nuestra salud mental?</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Afecta la tecnología a nuestra salud mental?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Afecta la tecnología a nuestra salud mental?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>¿Afecta la tecnología a nuestra salud mental?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnoh2vrb-uh6h5o8zb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Descripción de la SdA</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Descripción de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Descripción de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoh2vrb-uh6h5o8zb</odePageId>
+      <odeBlockId>block-mn8my6qn-4y30qomca</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoh2vrb-uh6h5o8zb</odePageId>
+          <odeBlockId>block-mn8my6qn-4y30qomca</odeBlockId>
+          <odeIdeviceId>idevice-mn8my6qn-vf8p5sg4n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Etapa educativa:<span style="color: #0000ff; background-color: #ccffff;"> 4º ESO</span></strong></p>
+<p><strong>Área: <span style="color: #0000ff;">Orientación Educativa</span></strong></p>
+<p><strong>Materia</strong>:<span style="color: #0000ff; background-color: #ccffff;"> <b>Tutoría/Sesiones cedidas por el profesor/a de otra materia lectiva del grupo</b></span></p>
+<p><strong>Agrupamientos</strong>: <strong><span style="color: #0000ff;">Individual y por grupos de tres componentes.</span></strong></p>
+<p><strong>Organización espacial: <span style="color: #0000ff;">Por grupos</span></strong></p>
+<p><strong>Temporalización: <span style="color: #0000ff;"> 6 abril a 16 de abril, 3 hora a la semana, 6 lecciones. </span></strong></p>
+<table border="1" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 50%;">6 de abril</td>
+<td style="width: 50%;">Visualización de los contenidos de la unidad.</td>
+</tr>
+<tr>
+<td style="width: 50%;">8 - 10 abril</td>
+<td style="width: 50%;">Realización infografía sobre los peligros de las redes sociales, aunando y simplificando los conceptos dados, de manera individual.</td>
+</tr>
+<tr>
+<td style="width: 50%;">11 de abril</td>
+<td style="width: 50%;">Inicio actividad grupal. Se pedirá a los y las alumnos/as que trabajen en grupos de tres (grupos heterogéneos creados por la docente) para realizar un vídeo con la aplicación Canva sobre el tema.</td>
+</tr>
+<tr>
+<td style="width: 50%;">12 de abril</td>
+<td style="width: 50%;">El alumnado creará un vídeo en Canva en el que explicará los efectos negativos de las tecnologías actuales (redes sociales) en nuestra salud mental.</td>
+</tr>
+<tr>
+<td style="width: 50%;">16 de abril</td>
+<td style="width: 50%;">
+<p>El alumnado finalizará el vídeo y se lo enviará a la profesora por Teams.</p>
+<p>Entrega del producto final.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Productos obtenidos</strong>:</p>
+<ol>
+<li><strong><span style="color: #0000ff;">Infografía sobre el tema.</span></strong></li>
+<li><strong><span style="color: #0000ff;">Vídeo en canva en el que se explique en profundidad las consecuencias de las redes sociales en la salud mental. </span></strong></li>
+</ol>
+<p><strong>Recursos tecnológicos: <span style="color: #0000ff;">conectividad a internet, ordenadores portátiles y/o tablets del centro, proyector, pizarra digital. </span></strong></p>
+<p><strong>Herramientas tecnológicas:</strong></p>
+<ul>
+<li><span style="color: #0000ff;"><strong><span style="color: #000000;">Alumnado:</span> herramientas para presentaciones digitales (Canva).</strong></span></li>
+<li><span style="color: #0000ff;"><strong><span style="color: #000000;">Profesorado:</span> Teams, Genially.</strong></span></li>
+</ul>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mn8my6qn-vf8p5sg4n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Etapa educativa:<span style=\"color: #0000ff; background-color: #ccffff;\"> 4º ESO</span></strong></p>\n<p><strong>Área: <span style=\"color: #0000ff;\">Orientación Educativa</span></strong></p>\n<p><strong>Materia</strong>:<span style=\"color: #0000ff; background-color: #ccffff;\"> <b>Tutoría/Sesiones cedidas por el profesor/a de otra materia lectiva del grupo</b></span></p>\n<p><strong>Agrupamientos</strong>: <strong><span style=\"color: #0000ff;\">Individual y por grupos de tres componentes.</span></strong></p>\n<p><strong>Organización espacial: <span style=\"color: #0000ff;\">Por grupos</span></strong></p>\n<p><strong>Temporalización: <span style=\"color: #0000ff;\"> 6 abril a 16 de abril, 3 hora a la semana, 6 lecciones. </span></strong></p>\n<table border=\"1\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 50%;\">6 de abril</td>\n<td style=\"width: 50%;\">Visualización de los contenidos de la unidad.</td>\n</tr>\n<tr>\n<td style=\"width: 50%;\">8 - 10 abril</td>\n<td style=\"width: 50%;\">Realización infografía sobre los peligros de las redes sociales, aunando y simplificando los conceptos dados, de manera individual.</td>\n</tr>\n<tr>\n<td style=\"width: 50%;\">11 de abril</td>\n<td style=\"width: 50%;\">Inicio actividad grupal. Se pedirá a los y las alumnos/as que trabajen en grupos de tres (grupos heterogéneos creados por la docente) para realizar un vídeo con la aplicación Canva sobre el tema.</td>\n</tr>\n<tr>\n<td style=\"width: 50%;\">12 de abril</td>\n<td style=\"width: 50%;\">El alumnado creará un vídeo en Canva en el que explicará los efectos negativos de las tecnologías actuales (redes sociales) en nuestra salud mental.</td>\n</tr>\n<tr>\n<td style=\"width: 50%;\">16 de abril</td>\n<td style=\"width: 50%;\">\n<p>El alumnado finalizará el vídeo y se lo enviará a la profesora por Teams.</p>\n<p>Entrega del producto final.</p>\n</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Productos obtenidos</strong>:</p>\n<ol>\n<li><strong><span style=\"color: #0000ff;\">Infografía sobre el tema.</span></strong></li>\n<li><strong><span style=\"color: #0000ff;\">Vídeo en canva en el que se explique en profundidad las consecuencias de las redes sociales en la salud mental. </span></strong></li>\n</ol>\n<p><strong>Recursos tecnológicos: <span style=\"color: #0000ff;\">conectividad a internet, ordenadores portátiles y/o tablets del centro, proyector, pizarra digital. </span></strong></p>\n<p><strong>Herramientas tecnológicas:</strong></p>\n<ul>\n<li><span style=\"color: #0000ff;\"><strong><span style=\"color: #000000;\">Alumnado:</span> herramientas para presentaciones digitales (Canva).</strong></span></li>\n<li><span style=\"color: #0000ff;\"><strong><span style=\"color: #000000;\">Profesorado:</span> Teams, Genially.</strong></span></li>\n</ul>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnoh2vre-un16nsauq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Intención educativa</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoh2vre-un16nsauq</odePageId>
+      <odeBlockId>block-mn8my6qn-0y577abo4</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoh2vre-un16nsauq</odePageId>
+          <odeBlockId>block-mn8my6qn-0y577abo4</odeBlockId>
+          <odeIdeviceId>idevice-mn8my6qn-e0xv18411</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta situación de aprendizaje tiene como intención principal que el alumnado tome conciencia de los efectos negativos que el uso intensivo y poco reflexivo de las tecnologías actuales puede generar en su bienestar personal, su salud mental y su desarrollo social. A través de espacios de análisis y diálogo, se pretende que los estudiantes reconozcan cómo la presencia constante de pantallas, redes sociales y dispositivos digitales puede alterar su concentración, aumentar sus niveles de ansiedad y afectar a la calidad de su descanso y de sus relaciones interpersonales.</p>
+<p>La propuesta educativa busca que el alumnado desarrolle un pensamiento crítico que le permita identificar dinámicas digitales perjudiciales, como la dependencia del móvil, la sobreexposición a contenidos, la comparación social constante o la presión por mantener presencia en redes. Al reflexionar sobre estas prácticas, los estudiantes podrán comprender cómo afectan a su autoestima, a su autoconcepto y a su capacidad para gestionar las emociones de forma saludable.</p>
+<p>Asimismo, se pretende que el alumnado reconozca el impacto que tienen los algoritmos, la inmediatez informativa y la saturación de estímulos sobre su forma de procesar la información, su paciencia y su capacidad para mantener la atención prolongada en tareas escolares o actividades cotidianas. La intención es promover una actitud crítica ante los mecanismos que emplean las plataformas digitales para captar y mantener la atención, favoreciendo que los estudiantes comprendan el riesgo de desarrollar hábitos compulsivos o adictivos.</p>
+<p>La situación de aprendizaje también aborda las consecuencias sociales del uso inadecuado de la tecnología, poniendo el foco en la pérdida de interacción presencial, la disminución de habilidades comunicativas y la tendencia al aislamiento que pueden experimentar algunos jóvenes. A su vez, se pretende visibilizar los riesgos vinculados a la desinformación, el ciberacoso, la exposición a contenidos inapropiados y la falta de privacidad en entornos digitales, para que el alumnado pueda reconocerlos y actuar con responsabilidad y criterio.</p>
+<p>Finalmente, esta propuesta educativa busca generar un contexto seguro en el que los estudiantes puedan expresar cómo les afecta su relación con la tecnología y recibir herramientas para establecer hábitos más saludables. Se pretende que experimenten estrategias de regulación, autocontrol y uso consciente de los dispositivos, comprendiendo la importancia de encontrar un equilibrio que favorezca su bienestar integral.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mn8my6qn-e0xv18411","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta situación de aprendizaje tiene como intención principal que el alumnado tome conciencia de los efectos negativos que el uso intensivo y poco reflexivo de las tecnologías actuales puede generar en su bienestar personal, su salud mental y su desarrollo social. A través de espacios de análisis y diálogo, se pretende que los estudiantes reconozcan cómo la presencia constante de pantallas, redes sociales y dispositivos digitales puede alterar su concentración, aumentar sus niveles de ansiedad y afectar a la calidad de su descanso y de sus relaciones interpersonales.</p>\n<p>La propuesta educativa busca que el alumnado desarrolle un pensamiento crítico que le permita identificar dinámicas digitales perjudiciales, como la dependencia del móvil, la sobreexposición a contenidos, la comparación social constante o la presión por mantener presencia en redes. Al reflexionar sobre estas prácticas, los estudiantes podrán comprender cómo afectan a su autoestima, a su autoconcepto y a su capacidad para gestionar las emociones de forma saludable.</p>\n<p>Asimismo, se pretende que el alumnado reconozca el impacto que tienen los algoritmos, la inmediatez informativa y la saturación de estímulos sobre su forma de procesar la información, su paciencia y su capacidad para mantener la atención prolongada en tareas escolares o actividades cotidianas. La intención es promover una actitud crítica ante los mecanismos que emplean las plataformas digitales para captar y mantener la atención, favoreciendo que los estudiantes comprendan el riesgo de desarrollar hábitos compulsivos o adictivos.</p>\n<p>La situación de aprendizaje también aborda las consecuencias sociales del uso inadecuado de la tecnología, poniendo el foco en la pérdida de interacción presencial, la disminución de habilidades comunicativas y la tendencia al aislamiento que pueden experimentar algunos jóvenes. A su vez, se pretende visibilizar los riesgos vinculados a la desinformación, el ciberacoso, la exposición a contenidos inapropiados y la falta de privacidad en entornos digitales, para que el alumnado pueda reconocerlos y actuar con responsabilidad y criterio.</p>\n<p>Finalmente, esta propuesta educativa busca generar un contexto seguro en el que los estudiantes puedan expresar cómo les afecta su relación con la tecnología y recibir herramientas para establecer hábitos más saludables. Se pretende que experimenten estrategias de regulación, autocontrol y uso consciente de los dispositivos, comprendiendo la importancia de encontrar un equilibrio que favorezca su bienestar integral.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnoh2vrf-jgjg3w4rt</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Elementos curriculares</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoh2vrf-jgjg3w4rt</odePageId>
+      <odeBlockId>block-mn8my6qo-m85bciqkp</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoh2vrf-jgjg3w4rt</odePageId>
+          <odeBlockId>block-mn8my6qo-m85bciqkp</odeBlockId>
+          <odeIdeviceId>idevice-mn8my6qo-fwb07rvvg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100%; height: 1523px;">
+<tbody>
+<tr style="height: 278px;">
+<td style="width: 50%; height: 278px;"><strong><span style="background-color: #99ccff;">Competencias clave</span></strong></td>
+<td style="width: 50%; height: 278px;">
+<p>STEM (3-5)</p>
+<p>Aplica estrategias de análisis para identificar cómo determinados diseños tecnológicos, algoritmos o patrones de uso pueden generar dependencia, pérdida de atención o riesgos asociados.<br />CD (2-3-4)</p>
+<p>Utiliza de forma crítica herramientas digitales, gestionando su identidad, privacidad y seguridad ante riesgos como desinformación, acoso, sobreexposición o pérdida de bienestar.<br />Participa de forma segura y responsable en entornos digitales, aplicando criterios éticos y preventivos.<br />CPSAA (1.1)</p>
+<p>Reconoce cómo sus hábitos digitales afectan a su salud emocional y social, desarrollando estrategias de autocontrol, regulación y bienestar digital.<br />CE (1-3)</p>
+<p>Analiza críticamente productos digitales (redes, contenidos, mensajes) interpretando su impacto en la autoestima, la convivencia y la percepción de la realidad.<br />CCL (3)</p>
+<p>Localiza, contrasta y evalúa información sobre los riesgos tecnológicos, distinguiendo fuentes fiables, detectando manipulación y evitando caer en prácticas nocivas.<br />CC (2)</p>
+<p>Comprende los derechos y responsabilidades asociados al uso de la tecnología, actuando de manera ética ante situaciones de riesgo como ciberacoso, difusión de contenidos, privacidad o identidad digital.</p>
+</td>
+</tr>
+<tr style="height: 453px;">
+<td style="width: 50%; height: 453px;"><strong><span style="background-color: #99ccff;">Competencias específicas</span></strong></td>
+<td style="width: 50%; height: 453px;">
+<p>CE.2. Diseñar y manipular digitalmente elementos multimedia aplicando las herramientas y procedimientos adecuados para elaborar productos que analicen o visibilicen los efectos negativos del uso de las tecnologías, incorporándolos posteriormente a creaciones cooperativas o campañas de concienciación.</p>
+<p>CE.5. Identificar los riesgos asociados al uso intensivo o inadecuado de los sistemas digitales y adquirir hábitos que fomenten el bienestar digital, la protección de datos personales y la seguridad en línea. Seleccionar y aplicar estrategias que permitan actuar de forma segura en los entornos virtuales y proteger la integridad personal y emocional ante situaciones como ciberacoso, pérdida de privacidad, manipulación, exposición excesiva o conductas de riesgo.</p>
+</td>
+</tr>
+<tr style="height: 346px;">
+<td style="width: 50%; height: 346px;"><strong><span style="background-color: #99ccff;">Saberes básicos</span></strong></td>
+<td style="width: 50%; height: 346px;">
+<p>Bloque B – Creaciones digitales multimedia<br />Utilización de herramientas básicas de edición de vídeo, audio e imagen para analizar o representar los efectos negativos de las tecnologías.<br />Producción de infografías, cápsulas informativas o clips audiovisuales destinados a promover el uso responsable y crítico de los dispositivos digitales.<br />Bloque E – Ciberseguridad y bienestar digital<br />Identificación de riesgos habituales: uso compulsivo del móvil, pérdida de concentración, ansiedad digital, adicción a redes, fragmentación de la atención, FOMO, sobreexposición.<br />Prevención de ciberacoso y situaciones de riesgo (sexting, grooming, difusión de contenido sin consentimiento).<br />Gestión de la identidad, reputación y huella digital: impacto emocional y social.<br />Medidas de protección de datos personales y configuración segura en redes sociales.<br />Herramientas y estrategias para promover hábitos saludables de uso tecnológico y bienestar digital.</p>
+</td>
+</tr>
+<tr style="height: 423px;">
+<td style="width: 50%; height: 423px;"><strong><span style="background-color: #99ccff;">Criterios de evaluación (actividad no evaluable por pertenecer al Plan de Acción Tutorial)</span></strong></td>
+<td style="width: 50%; height: 423px;">
+<p>CEV.2.3. Crear productos digitales sencillos (infografías, vídeos cortos, animaciones) utilizando herramientas adecuadas para analizar y comunicar los efectos negativos del uso de la tecnología y promover hábitos saludables.</p>
+<p>CEV.5.2. Identificar y manejar herramientas básicas de protección digital —como control de privacidad, filtros de seguridad o detección de aplicaciones nocivas— seleccionando la opción más adecuada para prevenir riesgos asociados al bienestar digital y a la seguridad personal.</p>
+<p>CEV.5.4. Conocer pautas de actuación ante vulneraciones de la identidad digital, la privacidad, la intimidad o la salud emocional derivadas del uso de tecnologías, y saber cómo actuar ante situaciones como ciberacoso, exposición excesiva, sexting, grooming o difusión no consentida de contenido, desde una perspectiva de prevención y cuidado personal y colectivo.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mn8my6qo-fwb07rvvg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100%; height: 1523px;\">\n<tbody>\n<tr style=\"height: 278px;\">\n<td style=\"width: 50%; height: 278px;\"><strong><span style=\"background-color: #99ccff;\">Competencias clave</span></strong></td>\n<td style=\"width: 50%; height: 278px;\">\n<p>STEM (3-5)</p>\n<p>Aplica estrategias de análisis para identificar cómo determinados diseños tecnológicos, algoritmos o patrones de uso pueden generar dependencia, pérdida de atención o riesgos asociados.<br />CD (2-3-4)</p>\n<p>Utiliza de forma crítica herramientas digitales, gestionando su identidad, privacidad y seguridad ante riesgos como desinformación, acoso, sobreexposición o pérdida de bienestar.<br />Participa de forma segura y responsable en entornos digitales, aplicando criterios éticos y preventivos.<br />CPSAA (1.1)</p>\n<p>Reconoce cómo sus hábitos digitales afectan a su salud emocional y social, desarrollando estrategias de autocontrol, regulación y bienestar digital.<br />CE (1-3)</p>\n<p>Analiza críticamente productos digitales (redes, contenidos, mensajes) interpretando su impacto en la autoestima, la convivencia y la percepción de la realidad.<br />CCL (3)</p>\n<p>Localiza, contrasta y evalúa información sobre los riesgos tecnológicos, distinguiendo fuentes fiables, detectando manipulación y evitando caer en prácticas nocivas.<br />CC (2)</p>\n<p>Comprende los derechos y responsabilidades asociados al uso de la tecnología, actuando de manera ética ante situaciones de riesgo como ciberacoso, difusión de contenidos, privacidad o identidad digital.</p>\n</td>\n</tr>\n<tr style=\"height: 453px;\">\n<td style=\"width: 50%; height: 453px;\"><strong><span style=\"background-color: #99ccff;\">Competencias específicas</span></strong></td>\n<td style=\"width: 50%; height: 453px;\">\n<p>CE.2. Diseñar y manipular digitalmente elementos multimedia aplicando las herramientas y procedimientos adecuados para elaborar productos que analicen o visibilicen los efectos negativos del uso de las tecnologías, incorporándolos posteriormente a creaciones cooperativas o campañas de concienciación.</p>\n<p>CE.5. Identificar los riesgos asociados al uso intensivo o inadecuado de los sistemas digitales y adquirir hábitos que fomenten el bienestar digital, la protección de datos personales y la seguridad en línea. Seleccionar y aplicar estrategias que permitan actuar de forma segura en los entornos virtuales y proteger la integridad personal y emocional ante situaciones como ciberacoso, pérdida de privacidad, manipulación, exposición excesiva o conductas de riesgo.</p>\n</td>\n</tr>\n<tr style=\"height: 346px;\">\n<td style=\"width: 50%; height: 346px;\"><strong><span style=\"background-color: #99ccff;\">Saberes básicos</span></strong></td>\n<td style=\"width: 50%; height: 346px;\">\n<p>Bloque B – Creaciones digitales multimedia<br />Utilización de herramientas básicas de edición de vídeo, audio e imagen para analizar o representar los efectos negativos de las tecnologías.<br />Producción de infografías, cápsulas informativas o clips audiovisuales destinados a promover el uso responsable y crítico de los dispositivos digitales.<br />Bloque E – Ciberseguridad y bienestar digital<br />Identificación de riesgos habituales: uso compulsivo del móvil, pérdida de concentración, ansiedad digital, adicción a redes, fragmentación de la atención, FOMO, sobreexposición.<br />Prevención de ciberacoso y situaciones de riesgo (sexting, grooming, difusión de contenido sin consentimiento).<br />Gestión de la identidad, reputación y huella digital: impacto emocional y social.<br />Medidas de protección de datos personales y configuración segura en redes sociales.<br />Herramientas y estrategias para promover hábitos saludables de uso tecnológico y bienestar digital.</p>\n</td>\n</tr>\n<tr style=\"height: 423px;\">\n<td style=\"width: 50%; height: 423px;\"><strong><span style=\"background-color: #99ccff;\">Criterios de evaluación (actividad no evaluable por pertenecer al Plan de Acción Tutorial)</span></strong></td>\n<td style=\"width: 50%; height: 423px;\">\n<p>CEV.2.3. Crear productos digitales sencillos (infografías, vídeos cortos, animaciones) utilizando herramientas adecuadas para analizar y comunicar los efectos negativos del uso de la tecnología y promover hábitos saludables.</p>\n<p>CEV.5.2. Identificar y manejar herramientas básicas de protección digital —como control de privacidad, filtros de seguridad o detección de aplicaciones nocivas— seleccionando la opción más adecuada para prevenir riesgos asociados al bienestar digital y a la seguridad personal.</p>\n<p>CEV.5.4. Conocer pautas de actuación ante vulneraciones de la identidad digital, la privacidad, la intimidad o la salud emocional derivadas del uso de tecnologías, y saber cómo actuar ante situaciones como ciberacoso, exposición excesiva, sexting, grooming o difusión no consentida de contenido, desde una perspectiva de prevención y cuidado personal y colectivo.</p>\n</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnoh2vrf-084275882</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Metodologías activas</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoh2vrf-084275882</odePageId>
+      <odeBlockId>block-mn8my6qo-59zjsl6rv</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoh2vrf-084275882</odePageId>
+          <odeBlockId>block-mn8my6qo-59zjsl6rv</odeBlockId>
+          <odeIdeviceId>idevice-mn8my6qo-rt6b22v8l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<ul>
+<li>Flipped Classroom.</li>
+<li>Empleo de Entornos Personales de Aprendizaje.</li>
+</ul>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<ul>\n<li>Flipped Classroom.</li>\n<li>Empleo de Entornos Personales de Aprendizaje.</li>\n</ul>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnoh2vrg-9j1jocp4u</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Vinculación con los proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoh2vrg-9j1jocp4u</odePageId>
+      <odeBlockId>block-mn8my6qo-9sbhrvbnv</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoh2vrg-9j1jocp4u</odePageId>
+          <odeBlockId>block-mn8my6qo-9sbhrvbnv</odeBlockId>
+          <odeIdeviceId>idevice-mn8my6qo-sewcno8x8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El vídeo más votado a nivel de clase, se proyectará en las sesiones de tutoría de cada grupo/nivel, dentro del Plan de Acción Tutorial.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mn8my6qo-sewcno8x8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El vídeo más votado a nivel de clase, se proyectará en las sesiones de tutoría de cada grupo/nivel, dentro del Plan de Acción Tutorial.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnoh2vrg-zmjw39vtc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoh2vrg-zmjw39vtc</odePageId>
+      <odeBlockId>block-mn8my6qo-537j9zk7b</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoh2vrg-zmjw39vtc</odePageId>
+          <odeBlockId>block-mn8my6qo-537j9zk7b</odeBlockId>
+          <odeIdeviceId>idevice-mn8my6qo-ad04e4oeb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Charla del Plan Director de Mejora para la Convivencia de la Guardia Civil "Riesgos en las relaciones TIC y ciberseguridad", realizada dentro del Plan de Acción Tutorial.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mn8my6qo-ad04e4oeb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Charla del Plan Director de Mejora para la Convivencia de la Guardia Civil \"Riesgos en las relaciones TIC y ciberseguridad\", realizada dentro del Plan de Acción Tutorial.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnoh2vrg-z6uaxi4q4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. Atribución y descarga</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoh2vrg-z6uaxi4q4</odePageId>
+      <odeBlockId>block-mn8my6qo-42g2zctih</odeBlockId>
+      <blockName>Autoría</blockName>
+      <iconName>assignment</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoh2vrg-z6uaxi4q4</odePageId>
+          <odeBlockId>block-mn8my6qo-42g2zctih</odeBlockId>
+          <odeIdeviceId>idevice-mn8my6qo-oli16ma1s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Exelearning realizado por Rebeca Llamedo Pandiella</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mn8my6qo-oli16ma1s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Exelearning realizado por Rebeca Llamedo Pandiella</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnoh2vrg-z6uaxi4q4</odePageId>
+      <odeBlockId>block-1774601340822-adktx13bk</odeBlockId>
+      <blockName>Licencia</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoh2vrg-z6uaxi4q4</odePageId>
+          <odeBlockId>block-1774601340822-adktx13bk</odeBlockId>
+          <odeIdeviceId>idevice-1774601340820-ns1fazvh2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Licencia Creative Commons CC BY-ND 4.0</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774601340820-ns1fazvh2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Licencia Creative Commons CC BY-ND 4.0</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
